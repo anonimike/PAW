@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import './Facturas.css';
 
-const API = 'http://localhost:3001/api';
+const API = '/api';
 
 // ── Íconos ───────────────────────────────────────────────────
 function IconReceipt() {

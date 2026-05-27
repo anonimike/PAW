@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import ProductoModal from '../components/ProductoModal';
 
-const API = 'http://localhost:3001/api';
+const API = '/api';
 
 /* ── Helpers de UI ── */
 function stockBadge(stock, min) {

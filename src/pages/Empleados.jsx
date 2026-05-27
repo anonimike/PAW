@@ -2,7 +2,7 @@ import { useState, useEffect, useCallback } from 'react';
 import EmpleadoModal from '../components/EmpleadoModal';
 import './shared.css';
 
-const API = 'http://localhost:3001/api';
+const API = '/api';
 
 /* ── Paleta de colores por rol ── */
 const ROLE_COLOR = {

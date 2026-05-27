@@ -2,7 +2,7 @@ import { useState, useEffect, useCallback } from 'react';
 import ProveedorModal from '../components/ProveedorModal';
 import './shared.css';
 
-const API = 'http://localhost:3001/api';
+const API = '/api';
 
 /* ── Paleta de colores por índice ── */
 const COLORS = ['#2563eb', '#16a34a', '#d97706', '#dc2626', '#7c3aed', '#0891b2', '#be185d'];

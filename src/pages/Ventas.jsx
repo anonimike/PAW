@@ -2,7 +2,7 @@ import { useRef, useState, useEffect, useCallback } from 'react';
 import { useOutletContext } from 'react-router-dom';
 import './Ventas.css';
 
-const API = 'http://localhost:3001/api';
+const API = '/api';
 
 // ── Íconos inline ─────────────────────────────────────────────
 const IconTrash = () => (

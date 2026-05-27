@@ -24,7 +24,7 @@ export default function EmpleadoModal({ open, onClose, onSaved, empleado }) {
   const [error,  setError]  = useState('');
   const firstRef = useRef(null);
 
-  const API = 'http://localhost:3001/api';
+  const API = '/api';
 
   useEffect(() => {
     if (!open) return;
